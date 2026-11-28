@@ -19,7 +19,6 @@ def build_parser() -> argparse.ArgumentParser:
 
     return parser
 
-
 def main() -> int:
     args = build_parser().parse_args()
 
